@@ -17,6 +17,6 @@ ___
 ___
 
 ### GitHub Stats
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=senshiner&theme=catppuccin_mocha&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=senshiner&theme=catppuccin_mocha&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
 <br />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=senshiner&theme=catppuccin_mocha&hide_border=false" alt="GitHub Streak" />
